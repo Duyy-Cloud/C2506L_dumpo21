@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Management App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>1. Product Management</h2>
+
+<label>Product Name:</label>
+<input type="text" id="productName">
+
+<label>Price:</label>
+<input type="number" id="productPrice">
+
+<button onclick="addProduct()">Add Product</button>
+
+<table id="productTable">
+    <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Action</th>
+    </tr>
+</table>
+
+<h2>2. User Management</h2>
+
+<label>User Name:</label>
+<input type="text" id="userName">
+
+<label>Email:</label>
+<input type="email" id="userEmail">
+
+<button onclick="addUser()">Add User</button>
+
+<table id="userTable">
+    <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Action</th>
+    </tr>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
